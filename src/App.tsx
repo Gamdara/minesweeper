@@ -8,7 +8,6 @@ function App() {
   const {
     grid,
     gameStatus,
-    flagCount,
     timer,
     minesLeft,
     revealCell,
