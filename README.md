@@ -1,69 +1,38 @@
-# React + TypeScript + Vite
+# Minesweeper Game
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+A modern, responsive implementation of the classic Minesweeper game built with React and TypeScript. Players must reveal all safe cells on a grid while avoiding hidden mines.
 
-Currently, two official plugins are available:
+## Technologies Used
+- React 18
+- TypeScript  
+- Vite
+- Tailwind CSS
+- ESLint
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+- Grid generation with multiple difficulty levels (Easy 9×9, Medium 16×16, Hard 16×30)
+- Mine placement after first click for fair gameplay
+- Cell revealing with flood-fill algorithm
+- Flagging system with right-click
+- Timer and mine counter
+- Win/loss detection
+- Game reset functionality
+- Responsive design
 
-## Expanding the ESLint configuration
+## Setup Instructions
+1. Clone the repository
+2. Install dependencies: `npm install`
+3. Start development server: `npm run dev`
+4. Open browser to `http://localhost:5173`
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## AI Support Explanation
+This project was developed collaboratively with Claude AI assistant. The AI contributed to:
+- Breaking down requirements into manageable tasks
+- Generating game logic and algorithms
+- Creating React components and TypeScript types
+- Implementing state management with custom hooks
+- Styling with Tailwind CSS
+- Debugging and optimization
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Human oversight included testing, requirements definition, design decisions, and quality assurance.
