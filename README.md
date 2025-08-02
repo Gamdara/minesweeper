@@ -27,7 +27,6 @@ A modern, responsive implementation of the classic Minesweeper game built with R
 4. Open browser to `http://localhost:5173`
 
 ## AI Support Explanation
-This project was developed collaboratively with Claude AI assistant. The AI contributed to:
 - Breaking down requirements into manageable tasks
 - Generating game logic and algorithms
 - Creating React components and TypeScript types
